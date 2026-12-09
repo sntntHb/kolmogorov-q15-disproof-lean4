@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4732](https://img.shields.io/badge/unsolved--science-PR%20%234732-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4732)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990788.svg)](https://doi.org/10.5281/zenodo.24990788)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) unconditional disproof of **Question 15** (*Search-to-Profile Reduction Conjecture*, Section 7) of A. Romashchenko, A. Shen, and M. Zimand, *27 Open Problems in Kolmogorov Complexity* (`arXiv:2203.15109v1`, `ARXC-30014`).
 
