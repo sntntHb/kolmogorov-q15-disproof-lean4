@@ -1,0 +1,23 @@
+{
+  "title": "Unconditional Disproof of Question 15 (Search-to-Profile Reduction Conjecture) in arXiv:2203.15109v1",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) unconditional disproof of Question 15 (Search-to-Profile Reduction Conjecture, Section 7) of A. Romashchenko, A. Shen, and M. Zimand, 27 Open Problems in Kolmogorov Complexity (arXiv:2203.15109v1, ARXC-30014).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2203.15109",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
